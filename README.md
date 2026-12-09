@@ -6,6 +6,7 @@ My C++ LeetCode Practice Solutions
 ## Math
 |  |
 | ------- |
+| [2582-pass-the-pillow](https://github.com/Navina2007/LeetCode_problems/tree/master/2582-pass-the-pillow) |
 | [2651-calculate-delayed-arrival-time](https://github.com/Navina2007/LeetCode_problems/tree/master/2651-calculate-delayed-arrival-time) |
 ## Array
 |  |
@@ -15,4 +16,8 @@ My C++ LeetCode Practice Solutions
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/Navina2007/LeetCode_problems/tree/master/1672-richest-customer-wealth) |
+## Simulation
+|  |
+| ------- |
+| [2582-pass-the-pillow](https://github.com/Navina2007/LeetCode_problems/tree/master/2582-pass-the-pillow) |
 <!---LeetCode Topics End-->
