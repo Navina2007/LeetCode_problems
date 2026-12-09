@@ -1,2 +1,2 @@
-# LeetCode-CPP
+# LeetCode
 My C++ LeetCode Practice Solutions
