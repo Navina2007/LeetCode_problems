@@ -6,6 +6,7 @@ My C++ LeetCode Practice Solutions
 ## Math
 |  |
 | ------- |
+| [1688-count-of-matches-in-tournament](https://github.com/Navina2007/LeetCode_problems/tree/master/1688-count-of-matches-in-tournament) |
 | [2582-pass-the-pillow](https://github.com/Navina2007/LeetCode_problems/tree/master/2582-pass-the-pillow) |
 | [2651-calculate-delayed-arrival-time](https://github.com/Navina2007/LeetCode_problems/tree/master/2651-calculate-delayed-arrival-time) |
 ## Array
@@ -19,5 +20,6 @@ My C++ LeetCode Practice Solutions
 ## Simulation
 |  |
 | ------- |
+| [1688-count-of-matches-in-tournament](https://github.com/Navina2007/LeetCode_problems/tree/master/1688-count-of-matches-in-tournament) |
 | [2582-pass-the-pillow](https://github.com/Navina2007/LeetCode_problems/tree/master/2582-pass-the-pillow) |
 <!---LeetCode Topics End-->
