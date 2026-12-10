@@ -7,12 +7,14 @@ My C++ LeetCode Practice Solutions
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Navina2007/LeetCode_problems/tree/master/0319-bulb-switcher) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Navina2007/LeetCode_problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1688-count-of-matches-in-tournament](https://github.com/Navina2007/LeetCode_problems/tree/master/1688-count-of-matches-in-tournament) |
 | [2582-pass-the-pillow](https://github.com/Navina2007/LeetCode_problems/tree/master/2582-pass-the-pillow) |
 | [2651-calculate-delayed-arrival-time](https://github.com/Navina2007/LeetCode_problems/tree/master/2651-calculate-delayed-arrival-time) |
 ## Array
 |  |
 | ------- |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Navina2007/LeetCode_problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1672-richest-customer-wealth](https://github.com/Navina2007/LeetCode_problems/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/Navina2007/LeetCode_problems/tree/master/1920-build-array-from-permutation) |
 ## Matrix
