@@ -36,9 +36,18 @@ My C++ LeetCode Practice Solutions
 ## Hash Table
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Navina2007/LeetCode_problems/tree/master/0242-valid-anagram) |
 | [1512-number-of-good-pairs](https://github.com/Navina2007/LeetCode_problems/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/Navina2007/LeetCode_problems/tree/master/1512-number-of-good-pairs) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Navina2007/LeetCode_problems/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Navina2007/LeetCode_problems/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
