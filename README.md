@@ -6,6 +6,7 @@ My C++ LeetCode Practice Solutions
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Navina2007/LeetCode_problems/tree/master/0319-bulb-switcher) |
 | [1688-count-of-matches-in-tournament](https://github.com/Navina2007/LeetCode_problems/tree/master/1688-count-of-matches-in-tournament) |
 | [2582-pass-the-pillow](https://github.com/Navina2007/LeetCode_problems/tree/master/2582-pass-the-pillow) |
 | [2651-calculate-delayed-arrival-time](https://github.com/Navina2007/LeetCode_problems/tree/master/2651-calculate-delayed-arrival-time) |
@@ -22,4 +23,8 @@ My C++ LeetCode Practice Solutions
 | ------- |
 | [1688-count-of-matches-in-tournament](https://github.com/Navina2007/LeetCode_problems/tree/master/1688-count-of-matches-in-tournament) |
 | [2582-pass-the-pillow](https://github.com/Navina2007/LeetCode_problems/tree/master/2582-pass-the-pillow) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Navina2007/LeetCode_problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
