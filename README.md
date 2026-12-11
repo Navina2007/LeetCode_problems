@@ -51,6 +51,7 @@ My C++ LeetCode Practice Solutions
 | ------- |
 | [0242-valid-anagram](https://github.com/Navina2007/LeetCode_problems/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/Navina2007/LeetCode_problems/tree/master/0387-first-unique-character-in-a-string) |
+| [0557-reverse-words-in-a-string-iii](https://github.com/Navina2007/LeetCode_problems/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1189-maximum-number-of-balloons](https://github.com/Navina2007/LeetCode_problems/tree/master/1189-maximum-number-of-balloons) |
 ## Sorting
 |  |
@@ -60,4 +61,8 @@ My C++ LeetCode Practice Solutions
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Navina2007/LeetCode_problems/tree/master/0387-first-unique-character-in-a-string) |
+## Two Pointers
+|  |
+| ------- |
+| [0557-reverse-words-in-a-string-iii](https://github.com/Navina2007/LeetCode_problems/tree/master/0557-reverse-words-in-a-string-iii) |
 <!---LeetCode Topics End-->
