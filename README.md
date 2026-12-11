@@ -37,17 +37,24 @@ My C++ LeetCode Practice Solutions
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Navina2007/LeetCode_problems/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/Navina2007/LeetCode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/Navina2007/LeetCode_problems/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Navina2007/LeetCode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/Navina2007/LeetCode_problems/tree/master/1512-number-of-good-pairs) |
 ## String
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Navina2007/LeetCode_problems/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/Navina2007/LeetCode_problems/tree/master/0387-first-unique-character-in-a-string) |
 ## Sorting
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Navina2007/LeetCode_problems/tree/master/0242-valid-anagram) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Navina2007/LeetCode_problems/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
