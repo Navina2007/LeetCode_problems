@@ -15,6 +15,7 @@ My C++ LeetCode Practice Solutions
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Navina2007/LeetCode_problems/tree/master/0169-majority-element) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Navina2007/LeetCode_problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/Navina2007/LeetCode_problems/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/Navina2007/LeetCode_problems/tree/master/1672-richest-customer-wealth) |
@@ -36,6 +37,7 @@ My C++ LeetCode Practice Solutions
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Navina2007/LeetCode_problems/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Navina2007/LeetCode_problems/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/Navina2007/LeetCode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/Navina2007/LeetCode_problems/tree/master/1189-maximum-number-of-balloons) |
@@ -43,6 +45,7 @@ My C++ LeetCode Practice Solutions
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Navina2007/LeetCode_problems/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Navina2007/LeetCode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/Navina2007/LeetCode_problems/tree/master/1189-maximum-number-of-balloons) |
 | [1512-number-of-good-pairs](https://github.com/Navina2007/LeetCode_problems/tree/master/1512-number-of-good-pairs) |
@@ -58,6 +61,7 @@ My C++ LeetCode Practice Solutions
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Navina2007/LeetCode_problems/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Navina2007/LeetCode_problems/tree/master/0242-valid-anagram) |
 ## Queue
 |  |
@@ -68,4 +72,12 @@ My C++ LeetCode Practice Solutions
 | ------- |
 | [0344-reverse-string](https://github.com/Navina2007/LeetCode_problems/tree/master/0344-reverse-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Navina2007/LeetCode_problems/tree/master/0557-reverse-words-in-a-string-iii) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Navina2007/LeetCode_problems/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Navina2007/LeetCode_problems/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
