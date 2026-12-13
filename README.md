@@ -44,6 +44,7 @@ My C++ LeetCode Practice Solutions
 | [0242-valid-anagram](https://github.com/Navina2007/LeetCode_problems/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Navina2007/LeetCode_problems/tree/master/0290-word-pattern) |
 | [0387-first-unique-character-in-a-string](https://github.com/Navina2007/LeetCode_problems/tree/master/0387-first-unique-character-in-a-string) |
+| [0771-jewels-and-stones](https://github.com/Navina2007/LeetCode_problems/tree/master/0771-jewels-and-stones) |
 | [1189-maximum-number-of-balloons](https://github.com/Navina2007/LeetCode_problems/tree/master/1189-maximum-number-of-balloons) |
 | [1512-number-of-good-pairs](https://github.com/Navina2007/LeetCode_problems/tree/master/1512-number-of-good-pairs) |
 ## Counting
@@ -63,6 +64,7 @@ My C++ LeetCode Practice Solutions
 | [0344-reverse-string](https://github.com/Navina2007/LeetCode_problems/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Navina2007/LeetCode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Navina2007/LeetCode_problems/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0771-jewels-and-stones](https://github.com/Navina2007/LeetCode_problems/tree/master/0771-jewels-and-stones) |
 | [1189-maximum-number-of-balloons](https://github.com/Navina2007/LeetCode_problems/tree/master/1189-maximum-number-of-balloons) |
 | [2129-capitalize-the-title](https://github.com/Navina2007/LeetCode_problems/tree/master/2129-capitalize-the-title) |
 ## Sorting
