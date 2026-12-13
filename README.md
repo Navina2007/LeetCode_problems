@@ -15,6 +15,7 @@ My C++ LeetCode Practice Solutions
 ## Array
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Navina2007/LeetCode_problems/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Navina2007/LeetCode_problems/tree/master/0169-majority-element) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Navina2007/LeetCode_problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/Navina2007/LeetCode_problems/tree/master/1512-number-of-good-pairs) |
@@ -37,6 +38,7 @@ My C++ LeetCode Practice Solutions
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Navina2007/LeetCode_problems/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Navina2007/LeetCode_problems/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Navina2007/LeetCode_problems/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Navina2007/LeetCode_problems/tree/master/0242-valid-anagram) |
@@ -54,6 +56,7 @@ My C++ LeetCode Practice Solutions
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Navina2007/LeetCode_problems/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/Navina2007/LeetCode_problems/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Navina2007/LeetCode_problems/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Navina2007/LeetCode_problems/tree/master/0290-word-pattern) |
@@ -65,6 +68,7 @@ My C++ LeetCode Practice Solutions
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Navina2007/LeetCode_problems/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Navina2007/LeetCode_problems/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Navina2007/LeetCode_problems/tree/master/0242-valid-anagram) |
 ## Queue
