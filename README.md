@@ -15,6 +15,7 @@ My C++ LeetCode Practice Solutions
 ## Array
 |  |
 | ------- |
+| [0018-4sum](https://github.com/Navina2007/LeetCode_problems/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/Navina2007/LeetCode_problems/tree/master/0027-remove-element) |
 | [0049-group-anagrams](https://github.com/Navina2007/LeetCode_problems/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Navina2007/LeetCode_problems/tree/master/0088-merge-sorted-array) |
@@ -73,6 +74,7 @@ My C++ LeetCode Practice Solutions
 ## Sorting
 |  |
 | ------- |
+| [0018-4sum](https://github.com/Navina2007/LeetCode_problems/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/Navina2007/LeetCode_problems/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Navina2007/LeetCode_problems/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Navina2007/LeetCode_problems/tree/master/0169-majority-element) |
@@ -85,6 +87,7 @@ My C++ LeetCode Practice Solutions
 ## Two Pointers
 |  |
 | ------- |
+| [0018-4sum](https://github.com/Navina2007/LeetCode_problems/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/Navina2007/LeetCode_problems/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/Navina2007/LeetCode_problems/tree/master/0088-merge-sorted-array) |
 | [0344-reverse-string](https://github.com/Navina2007/LeetCode_problems/tree/master/0344-reverse-string) |
