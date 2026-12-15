@@ -15,6 +15,7 @@ My C++ LeetCode Practice Solutions
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/Navina2007/LeetCode_problems/tree/master/0027-remove-element) |
 | [0049-group-anagrams](https://github.com/Navina2007/LeetCode_problems/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Navina2007/LeetCode_problems/tree/master/0169-majority-element) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Navina2007/LeetCode_problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -80,6 +81,7 @@ My C++ LeetCode Practice Solutions
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/Navina2007/LeetCode_problems/tree/master/0027-remove-element) |
 | [0344-reverse-string](https://github.com/Navina2007/LeetCode_problems/tree/master/0344-reverse-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Navina2007/LeetCode_problems/tree/master/0557-reverse-words-in-a-string-iii) |
 ## Divide and Conquer
