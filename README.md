@@ -19,6 +19,7 @@ My C++ LeetCode Practice Solutions
 | [0049-group-anagrams](https://github.com/Navina2007/LeetCode_problems/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Navina2007/LeetCode_problems/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Navina2007/LeetCode_problems/tree/master/0169-majority-element) |
+| [0977-squares-of-a-sorted-array](https://github.com/Navina2007/LeetCode_problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Navina2007/LeetCode_problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/Navina2007/LeetCode_problems/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/Navina2007/LeetCode_problems/tree/master/1672-richest-customer-wealth) |
@@ -76,6 +77,7 @@ My C++ LeetCode Practice Solutions
 | [0088-merge-sorted-array](https://github.com/Navina2007/LeetCode_problems/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Navina2007/LeetCode_problems/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Navina2007/LeetCode_problems/tree/master/0242-valid-anagram) |
+| [0977-squares-of-a-sorted-array](https://github.com/Navina2007/LeetCode_problems/tree/master/0977-squares-of-a-sorted-array) |
 ## Queue
 |  |
 | ------- |
@@ -87,6 +89,7 @@ My C++ LeetCode Practice Solutions
 | [0088-merge-sorted-array](https://github.com/Navina2007/LeetCode_problems/tree/master/0088-merge-sorted-array) |
 | [0344-reverse-string](https://github.com/Navina2007/LeetCode_problems/tree/master/0344-reverse-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Navina2007/LeetCode_problems/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0977-squares-of-a-sorted-array](https://github.com/Navina2007/LeetCode_problems/tree/master/0977-squares-of-a-sorted-array) |
 ## Divide and Conquer
 |  |
 | ------- |
